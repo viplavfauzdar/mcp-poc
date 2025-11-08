@@ -22,7 +22,8 @@ pip-wheel-metadata/
 mcp-server/sandbox/*
 !mcp-server/sandbox/.gitkeep
 !mcp-server/sandbox/notes/
-!mcp-server/sandbox/notes/**
+!mcp-server/sandbox/notes/.gitkeep
+mcp-server/sandbox/**/*.txt
 
 # Testing / coverage
 .pytest_cache/
