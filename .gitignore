@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environments / secrets
+.env
+.env.*
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Sandbox data (keep structure + notes)
+mcp-server/sandbox/*
+!mcp-server/sandbox/.gitkeep
+!mcp-server/sandbox/notes/
+!mcp-server/sandbox/notes/**
+
+# Testing / coverage
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+
+# Type checker caches
+.mypy_cache/
+.pyre/
+.pytype/
+
+# IDE / editor folders
+.idea/
+.vscode/
+
+# OS metadata
+.DS_Store
